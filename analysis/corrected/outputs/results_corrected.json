@@ -1,0 +1,134 @@
+{
+  "source": {
+    "file": "cleaned_daily_data_JWA.csv",
+    "md5": "8097cf9ad714f699105df8976f6dc680",
+    "weather_station_id": "USW00093184",
+    "weather_station_name": "Santa Ana John Wayne Airport",
+    "first_complete": "2014-01-01",
+    "last_complete": "2025-12-16",
+    "complete_days": 4337,
+    "complete_days_through_2024": 3997,
+    "units_note": "wind and precipitation converted from m/s and mm to tenths so coefficients match the submitted analysis"
+  },
+  "sample": {
+    "N_days": 4337,
+    "N_pairs": 4320,
+    "calendar_gaps_excluded": 16
+  },
+  "desc": {
+    "pm25_mean": 11.007220428867882,
+    "pm25_sd": 6.290504315900743,
+    "wind_mean_ms": 2.1645376988701868,
+    "wind_sd_ms": 0.8739418876506424,
+    "precip_mean_mm": 0.7121512566290062,
+    "wet_day_share": 0.09407424486972561
+  },
+  "params_raw_units": {
+    "alpha": 3.6998699779101654,
+    "beta1": 0.006124109068849755,
+    "beta2": 0.0015680020883128759,
+    "beta3": 0.2086351134112819
+  },
+  "fit": {
+    "n": 4320,
+    "rmse": 4.304319047040027,
+    "mae": 2.7921709894060753,
+    "bias": -3.329024299024173e-15
+  },
+  "residual": {
+    "mean": -3.329024299024173e-15,
+    "lag1_autocorr": 0.04889736859286588
+  },
+  "peaks": {
+    "n_pairs_obs_ge_25": 143,
+    "share_underpredicted": 0.8811188811188811
+  },
+  "k_stats": {
+    "min": 0.22088333154898143,
+    "max": 1.6583276678828724,
+    "share_0_1": 0.9972331104450081,
+    "n_days_k_ge_1": 12,
+    "n_days_k_ge_2": 0
+  },
+  "scenarios": {
+    "calm_dry": {
+      "U_tenths_ms": 11.0,
+      "P_tenths_mm": 0.0,
+      "k": 0.2760003131686292,
+      "equilibrium": 13.40531079633101,
+      "t90_days": 7.129533996371734
+    },
+    "mean_weather": {
+      "U_tenths_ms": 21.645376988701866,
+      "P_tenths_mm": 7.121512566290062,
+      "k": 0.352360309502352,
+      "equilibrium": 10.500246134803298,
+      "t90_days": 5.300356818978958
+    },
+    "windy_dry": {
+      "U_tenths_ms": 32.0,
+      "P_tenths_mm": 0.0,
+      "k": 0.4046066036144741,
+      "equilibrium": 9.14436379648305,
+      "t90_days": 4.440576475367075
+    },
+    "rainy_mean_wind": {
+      "U_tenths_ms": 21.645376988701866,
+      "P_tenths_mm": 208.90000000000003,
+      "k": 0.6687493991750226,
+      "equilibrium": 5.53252082540092,
+      "t90_days": 2.084013566964197
+    }
+  },
+  "return_tendency": [
+    {
+      "lo": 0.0,
+      "hi": 5.0,
+      "n": 446,
+      "mean_dC": 1.774020926756353
+    },
+    {
+      "lo": 5.0,
+      "hi": 8.0,
+      "n": 934,
+      "mean_dC": 1.0690132048536758
+    },
+    {
+      "lo": 8.0,
+      "hi": 11.0,
+      "n": 1168,
+      "mean_dC": 0.27900114155251143
+    },
+    {
+      "lo": 11.0,
+      "hi": 14.0,
+      "n": 870,
+      "mean_dC": -0.008118773946360054
+    },
+    {
+      "lo": 14.0,
+      "hi": 18.0,
+      "n": 503,
+      "mean_dC": -0.6813021868787275
+    },
+    {
+      "lo": 18.0,
+      "hi": 25.0,
+      "n": 255,
+      "mean_dC": -2.839915032679739
+    },
+    {
+      "lo": 25.0,
+      "hi": 70.0,
+      "n": 143,
+      "mean_dC": -7.383216783216785
+    }
+  ],
+  "submitted_abstract": {
+    "N": 4105,
+    "rmse": 4.4,
+    "mae": 2.85,
+    "period_text": "2014-2024",
+    "station": "USW00023187"
+  }
+}
