@@ -1,14 +1,14 @@
 # Verification report — AGU26 Bright STaRS iPoster, Abstract 2070542 (final version)
 
-Final files: `poster_corrected/`.  Analysis: `corrected/run_corrected_analysis.py` (+ `fit_core.py`); results in `corrected/outputs/results_corrected.json`.
-The same scripts reproduce the submitted-abstract numbers from the original file (`original/`, results in `original/outputs/results_original.json`).
+Final files: `poster/`.  Analysis: `analysis/run_corrected_analysis.py` (+ `fit_core.py`); results in `analysis/outputs/results_corrected.json`.
+The submitted-abstract numbers were reproduced separately from the original data file (not included in this repository); the comparison is in section 3.
 
 ## 1. Data source, period and sample (poster)
 | Item | Value |
 |---|---|
 | PM2.5 | U.S. EPA Air Quality System daily means, Anaheim and Mission Viejo monitors; all records on a date averaged to one county value |
 | Weather | NOAA GHCN-Daily station USW00093184 (Santa Ana John Wayne Airport): wind speed (AWND) and precipitation (PRCP), converted from tenths of m/s and mm |
-| Processing | `jei-pm25-episode-recovery/src/02_clean_and_merge.py` (copy in `corrected/data/`); data file md5 `8097cf9ad714f699105df8976f6dc680` |
+| Processing | `jei-pm25-episode-recovery/src/02_clean_and_merge.py` (copy in `analysis/data/`); data file md5 `8097cf9ad714f699105df8976f6dc680` |
 | Complete days | **4,337**, 2014-01-01 to 2025-12-16 |
 | Pairs (C_t, C_t+1) | **4,320** dates exactly one calendar day apart (16 gaps in the record excluded) |
 | Model | C_t+1 − C_t = α − (β₁U + β₂P + β₃)C_t; least squares with β ≥ 0 (all positive) |
@@ -30,7 +30,7 @@ Scenario table (equilibrium and 90% recovery) is computed from the fitted coeffi
 | α / β₁ / β₂ / β₃ (per 0.1 units) | — | 3.4293 / 0.001926 / 0.001064 / 0.193103 | 3.6999 / 0.006124 / 0.001568 / 0.208635 |
 | RMSE / MAE | 4.40 / 2.85 | 4.404 / 2.853 | 4.304 / 2.792 |
 
-The abstract's N, RMSE and MAE (and the coefficients quoted in your message) were reproduced exactly from the original file. The poster states the difference in the Methods panel.
+The abstract's N, RMSE and MAE were reproduced exactly from the original file. The poster states the difference in the Methods panel.
 
 ## 4. Remaining uncertainties (not stated on the poster)
 * The original fitting code was not found; the original numbers were reproduced with a new script using the method described in the abstract. The unconstrained least-squares solution equals the constrained one.

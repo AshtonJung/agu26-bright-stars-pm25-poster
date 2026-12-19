@@ -37,13 +37,12 @@ Linear, spatially uniform removal with constant α; weather from a single airpor
 
 ## Repository layout
 - `poster/`: final poster (PDF, PNG, PPTX), figures, build script, presentation script
-- `analysis/corrected/`: final analysis (John Wayne Airport station): `run_corrected_analysis.py`, `fit_core.py`, data, outputs
-- `analysis/original/`: reproduction of the numbers in the submitted abstract (different station and period); see the comparison table in `VERIFICATION_REPORT.md`
-- `VERIFICATION_REPORT.md`: data sources, how each poster number was checked, and remaining uncertainties
+- `analysis/`: analysis code (`run_corrected_analysis.py`, `fit_core.py`), data, and outputs
+- `VERIFICATION_REPORT.md`: data sources, how each poster number was checked, how the poster differs from the submitted abstract, and remaining uncertainties
 
 ## Reproduce
 ```bash
-cd analysis/corrected
+cd analysis
 python run_corrected_analysis.py
 ```
 Requires Python 3 with numpy and pandas (figures need matplotlib).
