@@ -53,4 +53,4 @@ Requires Python 3 with numpy and pandas (figures need matplotlib).
 3. Tai et al. (2012). *Atmos. Chem. Phys.* 12(6), 3131–3145. doi:10.5194/acp-12-3131-2012
 4. Logan (2015). *A First Course in Differential Equations.* Springer.
 
-Contact: ajung0705@gmail.com
+Contact: ajung0705@gmail.com · ORCID: [0009-0005-4144-899X](https://orcid.org/0009-0005-4144-899X)
